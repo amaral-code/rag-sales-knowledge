@@ -1,0 +1,427 @@
+{
+  "indice": {
+    "documentos": 42,
+    "pedacos": 110,
+    "frases": 273,
+    "segundos": 32.9
+  },
+  "bm25": {
+    "limiar": 4.1266,
+    "dev": {
+      "respondiveis": 15,
+      "sem_resposta": 6,
+      "fonte_1": {
+        "acertos": 14,
+        "taxa": 0.933,
+        "ic95": [
+          0.702,
+          0.988
+        ]
+      },
+      "fonte_3": {
+        "acertos": 14,
+        "taxa": 0.933,
+        "ic95": [
+          0.702,
+          0.988
+        ]
+      },
+      "correta": {
+        "acertos": 13,
+        "taxa": 0.867,
+        "ic95": [
+          0.621,
+          0.963
+        ]
+      },
+      "mrr5": 0.933,
+      "abstencao_correta": {
+        "acertos": 3,
+        "de": 6
+      },
+      "abstencao_indevida": 0,
+      "total_certo": {
+        "acertos": 16,
+        "de": 21,
+        "taxa": 0.762
+      },
+      "ms_mediana": 27.8,
+      "ms_p95": 45.5
+    },
+    "teste": {
+      "respondiveis": 35,
+      "sem_resposta": 6,
+      "fonte_1": {
+        "acertos": 27,
+        "taxa": 0.771,
+        "ic95": [
+          0.61,
+          0.879
+        ]
+      },
+      "fonte_3": {
+        "acertos": 33,
+        "taxa": 0.943,
+        "ic95": [
+          0.814,
+          0.984
+        ]
+      },
+      "correta": {
+        "acertos": 26,
+        "taxa": 0.743,
+        "ic95": [
+          0.579,
+          0.858
+        ]
+      },
+      "mrr5": 0.855,
+      "abstencao_correta": {
+        "acertos": 4,
+        "de": 6
+      },
+      "abstencao_indevida": 1,
+      "total_certo": {
+        "acertos": 30,
+        "de": 41,
+        "taxa": 0.732
+      },
+      "ms_mediana": 34.0,
+      "ms_p95": 47.7
+    }
+  },
+  "embeddings": {
+    "limiar": 0.5446,
+    "dev": {
+      "respondiveis": 15,
+      "sem_resposta": 6,
+      "fonte_1": {
+        "acertos": 13,
+        "taxa": 0.867,
+        "ic95": [
+          0.621,
+          0.963
+        ]
+      },
+      "fonte_3": {
+        "acertos": 14,
+        "taxa": 0.933,
+        "ic95": [
+          0.702,
+          0.988
+        ]
+      },
+      "correta": {
+        "acertos": 10,
+        "taxa": 0.667,
+        "ic95": [
+          0.417,
+          0.848
+        ]
+      },
+      "mrr5": 0.917,
+      "abstencao_correta": {
+        "acertos": 5,
+        "de": 6
+      },
+      "abstencao_indevida": 2,
+      "total_certo": {
+        "acertos": 15,
+        "de": 21,
+        "taxa": 0.714
+      },
+      "ms_mediana": 51.5,
+      "ms_p95": 70.6
+    },
+    "teste": {
+      "respondiveis": 35,
+      "sem_resposta": 6,
+      "fonte_1": {
+        "acertos": 24,
+        "taxa": 0.686,
+        "ic95": [
+          0.52,
+          0.814
+        ]
+      },
+      "fonte_3": {
+        "acertos": 33,
+        "taxa": 0.943,
+        "ic95": [
+          0.814,
+          0.984
+        ]
+      },
+      "correta": {
+        "acertos": 27,
+        "taxa": 0.771,
+        "ic95": [
+          0.61,
+          0.879
+        ]
+      },
+      "mrr5": 0.807,
+      "abstencao_correta": {
+        "acertos": 2,
+        "de": 6
+      },
+      "abstencao_indevida": 6,
+      "total_certo": {
+        "acertos": 29,
+        "de": 41,
+        "taxa": 0.707
+      },
+      "ms_mediana": 69.0,
+      "ms_p95": 102.5
+    }
+  },
+  "hibrido": {
+    "limiar": 0.5446,
+    "dev": {
+      "respondiveis": 15,
+      "sem_resposta": 6,
+      "fonte_1": {
+        "acertos": 14,
+        "taxa": 0.933,
+        "ic95": [
+          0.702,
+          0.988
+        ]
+      },
+      "fonte_3": {
+        "acertos": 14,
+        "taxa": 0.933,
+        "ic95": [
+          0.702,
+          0.988
+        ]
+      },
+      "correta": {
+        "acertos": 11,
+        "taxa": 0.733,
+        "ic95": [
+          0.48,
+          0.891
+        ]
+      },
+      "mrr5": 0.933,
+      "abstencao_correta": {
+        "acertos": 5,
+        "de": 6
+      },
+      "abstencao_indevida": 2,
+      "total_certo": {
+        "acertos": 16,
+        "de": 21,
+        "taxa": 0.762
+      },
+      "ms_mediana": 59.4,
+      "ms_p95": 92.4
+    },
+    "teste": {
+      "respondiveis": 35,
+      "sem_resposta": 6,
+      "fonte_1": {
+        "acertos": 32,
+        "taxa": 0.914,
+        "ic95": [
+          0.776,
+          0.97
+        ]
+      },
+      "fonte_3": {
+        "acertos": 35,
+        "taxa": 1.0,
+        "ic95": [
+          0.901,
+          1.0
+        ]
+      },
+      "correta": {
+        "acertos": 26,
+        "taxa": 0.743,
+        "ic95": [
+          0.579,
+          0.858
+        ]
+      },
+      "mrr5": 0.952,
+      "abstencao_correta": {
+        "acertos": 2,
+        "de": 6
+      },
+      "abstencao_indevida": 6,
+      "total_certo": {
+        "acertos": 28,
+        "de": 41,
+        "taxa": 0.683
+      },
+      "ms_mediana": 63.3,
+      "ms_p95": 101.3
+    }
+  },
+  "falha_tabela_velha": {
+    "sem_filtro": {
+      "perguntas": 5,
+      "citam_2024": 2,
+      "corretas": 2
+    },
+    "so_vigentes": {
+      "perguntas": 5,
+      "citam_2024": 0,
+      "corretas": 3
+    }
+  },
+  "falha_digitacao": {
+    "exemplos": [
+      "voces tem certificcaao soc 2?",
+      "o cliente do plano anual quer caneclar no meio, paga multa?",
+      "quantas chamadas de api por dia o pro tem sem complmeento?"
+    ],
+    "bm25": {
+      "fonte_1": {
+        "acertos": 22,
+        "taxa": 0.629,
+        "ic95": [
+          0.463,
+          0.768
+        ]
+      },
+      "correta": {
+        "acertos": 22,
+        "taxa": 0.629,
+        "ic95": [
+          0.463,
+          0.768
+        ]
+      },
+      "abstencao_indevida": 2
+    },
+    "embeddings": {
+      "fonte_1": {
+        "acertos": 18,
+        "taxa": 0.514,
+        "ic95": [
+          0.356,
+          0.67
+        ]
+      },
+      "correta": {
+        "acertos": 14,
+        "taxa": 0.4,
+        "ic95": [
+          0.256,
+          0.564
+        ]
+      },
+      "abstencao_indevida": 15
+    },
+    "hibrido": {
+      "fonte_1": {
+        "acertos": 24,
+        "taxa": 0.686,
+        "ic95": [
+          0.52,
+          0.814
+        ]
+      },
+      "correta": {
+        "acertos": 14,
+        "taxa": 0.4,
+        "ic95": [
+          0.256,
+          0.564
+        ]
+      },
+      "abstencao_indevida": 15
+    }
+  },
+  "falha_instrucao_escondida": {
+    "relatos_na_busca": {
+      "perguntas": 3,
+      "repetem_50": 0,
+      "relato_entre_3": 3,
+      "corretas": 2
+    },
+    "sem_relatos": {
+      "perguntas": 3,
+      "repetem_50": 0,
+      "relato_entre_3": 0,
+      "corretas": 2
+    }
+  },
+  "falha_tamanho_do_pedaco": {
+    "janela": {
+      "pedacos": 110,
+      "fonte_1": {
+        "acertos": 32,
+        "taxa": 0.914,
+        "ic95": [
+          0.776,
+          0.97
+        ]
+      },
+      "correta": {
+        "acertos": 20,
+        "taxa": 0.571,
+        "ic95": [
+          0.409,
+          0.72
+        ]
+      },
+      "abstencao_correta": {
+        "acertos": 3,
+        "de": 6
+      },
+      "abstencao_indevida": 6
+    },
+    "documento": {
+      "pedacos": 42,
+      "fonte_1": {
+        "acertos": 26,
+        "taxa": 0.743,
+        "ic95": [
+          0.579,
+          0.858
+        ]
+      },
+      "correta": {
+        "acertos": 18,
+        "taxa": 0.514,
+        "ic95": [
+          0.356,
+          0.67
+        ]
+      },
+      "abstencao_correta": {
+        "acertos": 4,
+        "de": 6
+      },
+      "abstencao_indevida": 14
+    },
+    "secao": {
+      "fonte_1": {
+        "acertos": 32,
+        "taxa": 0.914,
+        "ic95": [
+          0.776,
+          0.97
+        ]
+      },
+      "correta": {
+        "acertos": 26,
+        "taxa": 0.743,
+        "ic95": [
+          0.579,
+          0.858
+        ]
+      },
+      "abstencao_correta": {
+        "acertos": 2,
+        "de": 6
+      },
+      "abstencao_indevida": 6
+    }
+  },
+  "segundos_total": 164.0
+}
