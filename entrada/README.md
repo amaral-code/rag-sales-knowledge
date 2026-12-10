@@ -1,0 +1,1 @@
+`tickets.csv`: os 2.133 tickets do [gerador da NovaTech](https://github.com/amaral-code/novatech-data-generator) (projeto 01), commit `c2c5a84`. Não há nome, e-mail nem telefone: só o id da conta, as datas, a categoria, a prioridade e um texto padronizado. É a fonte de `base/historico/`.

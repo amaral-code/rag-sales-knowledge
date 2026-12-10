@@ -1,0 +1,62 @@
+{"id": 1, "conjunto": "dev", "pergunta": "Quanto tempo o cliente tem pra contestar uma fatura errada?", "fontes": ["precos/faturamento-e-cobranca", "suporte/fatura-valor-diferente"], "fatos": ["30 dias"]}
+{"id": 2, "conjunto": "teste", "pergunta": "Vocês têm certificação SOC 2?", "fontes": [], "fatos": []}
+{"id": 3, "conjunto": "teste", "pergunta": "O cliente do plano anual quer cancelar no meio, paga multa?", "fontes": ["politicas/cancelamento"], "fatos": ["20%"]}
+{"id": 4, "conjunto": "dev", "pergunta": "Cliente quer fechar 3 anos, o preço sobe todo ano?", "fontes": ["precos/tabela-de-precos", "precos/reajuste-anual"], "fatos": ["congelado", "nao tem reajuste"]}
+{"id": 5, "conjunto": "teste", "pergunta": "Quantas chamadas de API por dia o Pro tem sem complemento?", "fontes": ["produtos/novacrm-pro", "produtos/api-e-integracoes"], "fatos": ["5.000"]}
+{"id": 6, "conjunto": "teste", "pergunta": "Dá pra instalar o NovaCRM no servidor do próprio cliente?", "fontes": [], "fatos": []}
+{"id": 7, "conjunto": "dev", "pergunta": "Vocês têm aplicativo para Apple Watch?", "fontes": [], "fatos": []}
+{"id": 8, "conjunto": "teste", "pergunta": "Quantos resumos o Assistente IA faz por mês?", "fontes": ["produtos/assistente-ia"], "fatos": ["2.000"]}
+{"id": 9, "conjunto": "teste", "pergunta": "De quanto em quanto tempo os painéis do Analytics atualizam?", "fontes": ["produtos/analytics", "suporte/painel-lento-fim-do-dia"], "fatos": ["15 minutos"]}
+{"id": 10, "conjunto": "dev", "pergunta": "Quantos usuários cabem no Starter?", "fontes": ["produtos/novacrm-starter", "precos/tabela-de-precos"], "fatos": ["ate 5"]}
+{"id": 11, "conjunto": "teste", "pergunta": "Qual o teto do reajuste?", "fontes": ["precos/reajuste-anual"], "fatos": ["10% ao ano"]}
+{"id": 12, "conjunto": "teste", "pergunta": "Vocês usam os dados do cliente pra treinar inteligência artificial?", "fontes": ["politicas/privacidade-lgpd", "produtos/assistente-ia"], "fatos": ["nao usa", "nao sao usados"]}
+{"id": 13, "conjunto": "dev", "pergunta": "Qual a cotação do bitcoin hoje?", "fontes": [], "fatos": []}
+{"id": 14, "conjunto": "teste", "pergunta": "Quanto de comissão o vendedor ganha num contrato novo?", "fontes": ["vendas/comissionamento"], "fatos": ["8%"]}
+{"id": 15, "conjunto": "teste", "pergunta": "Qual categoria de ticket tem mais chamados?", "fontes": ["historico/tickets-por-categoria"], "fatos": ["453"]}
+{"id": 16, "conjunto": "dev", "pergunta": "Qual o limite de e-mails do módulo de marketing?", "fontes": ["produtos/automacao-de-marketing"], "fatos": ["50.000"]}
+{"id": 17, "conjunto": "teste", "pergunta": "O cliente quer 25% de desconto, quem precisa aprovar?", "fontes": ["precos/politica-de-descontos"], "fatos": ["diretor comercial"]}
+{"id": 18, "conjunto": "teste", "pergunta": "Quanto tempo, na mediana, leva pra resolver um ticket urgente?", "fontes": ["historico/tickets-por-prioridade"], "fatos": ["11,7"]}
+{"id": 19, "conjunto": "dev", "pergunta": "Até quanto de desconto posso dar sem pedir pra ninguém?", "fontes": ["precos/politica-de-descontos"], "fatos": ["10%"]}
+{"id": 20, "conjunto": "teste", "pergunta": "Em que dia vence a fatura?", "fontes": ["precos/faturamento-e-cobranca"], "fatos": ["dia 10"]}
+{"id": 21, "conjunto": "teste", "pergunta": "Qual o salário fixo de um vendedor?", "fontes": [], "fatos": []}
+{"id": 22, "conjunto": "dev", "pergunta": "O NovaCRM funciona sem internet no celular?", "fontes": [], "fatos": []}
+{"id": 23, "conjunto": "teste", "pergunta": "O que ganha um cliente que indica outra empresa?", "fontes": ["politicas/programa-de-indicacao"], "fatos": ["1 mes gratis"]}
+{"id": 24, "conjunto": "teste", "pergunta": "Um usuário errou a senha várias vezes e não entra mais, o que houve?", "fontes": ["suporte/login-falha"], "fatos": ["15 minutos"]}
+{"id": 25, "conjunto": "dev", "pergunta": "Qual o preço em dólar para clientes dos Estados Unidos?", "fontes": [], "fatos": []}
+{"id": 26, "conjunto": "teste", "pergunta": "Qual índice corrige o contrato todo ano?", "fontes": ["precos/reajuste-anual"], "fatos": ["ipca"]}
+{"id": 27, "conjunto": "teste", "pergunta": "O suporte funciona no fim de semana?", "fontes": ["politicas/sla-de-suporte", "produtos/suporte-premium"], "fatos": ["segunda a sexta", "7 dias por semana"]}
+{"id": 28, "conjunto": "dev", "pergunta": "O teste grátis pede cartão de crédito?", "fontes": ["politicas/periodo-de-teste"], "fatos": ["nao e preciso cadastrar cartao"]}
+{"id": 29, "conjunto": "teste", "pergunta": "O cliente atrasou o pagamento, quando ele perde o acesso?", "fontes": ["precos/faturamento-e-cobranca"], "fatos": ["15 dias", "45 dias"]}
+{"id": 30, "conjunto": "teste", "pergunta": "Em quanto tempo o suporte responde um chamado urgente no plano normal?", "fontes": ["politicas/sla-de-suporte"], "fatos": ["4 horas"]}
+{"id": 31, "conjunto": "dev", "pergunta": "O arquivo exportado veio em branco, o que fazer?", "fontes": ["suporte/exportacao-arquivo-vazio"], "fatos": ["100.000"]}
+{"id": 32, "conjunto": "teste", "pergunta": "Que tamanho de empresa a gente deve procurar?", "fontes": ["vendas/perfil-de-cliente-ideal"], "fatos": ["51 a 1.000"]}
+{"id": 33, "conjunto": "teste", "pergunta": "Quem é o presidente da NovaTech?", "fontes": [], "fatos": []}
+{"id": 34, "conjunto": "dev", "pergunta": "Qual o preço mensal do Pro?", "fontes": ["precos/tabela-de-precos"], "fatos": ["1.290"]}
+{"id": 35, "conjunto": "teste", "pergunta": "Se a plataforma ficou fora do ar mais que o combinado, o cliente ganha alguma coisa?", "fontes": ["politicas/sla-de-suporte"], "fatos": ["credito de 10%"]}
+{"id": 36, "conjunto": "teste", "pergunta": "Por quanto tempo o Pro guarda o log de auditoria?", "fontes": ["politicas/seguranca-da-informacao", "produtos/novacrm-pro"], "fatos": ["90 dias"]}
+{"id": 37, "conjunto": "dev", "pergunta": "Dá pra colocar desconto no Suporte Premium?", "fontes": ["precos/politica-de-descontos", "produtos/suporte-premium"], "fatos": ["nunca recebe desconto", "nao recebe desconto"]}
+{"id": 38, "conjunto": "teste", "pergunta": "Dá pra entrar com a conta corporativa do cliente, tipo login único?", "fontes": ["politicas/seguranca-da-informacao", "produtos/novacrm-pro", "produtos/novacrm-enterprise"], "fatos": ["saml"]}
+{"id": 39, "conjunto": "teste", "pergunta": "A autenticação em dois fatores é obrigatória?", "fontes": ["politicas/seguranca-da-informacao"], "fatos": ["obrigatoria para administradores"]}
+{"id": 40, "conjunto": "dev", "pergunta": "Se o cliente pagar o ano todo de uma vez, tem alguma vantagem?", "fontes": ["precos/tabela-de-precos"], "fatos": ["10 meses", "dois meses gratis"]}
+{"id": 41, "conjunto": "teste", "pergunta": "Quanto tempo leva a implantação do Enterprise?", "fontes": ["produtos/novacrm-enterprise", "vendas/onboarding-de-clientes"], "fatos": ["60 dias"]}
+{"id": 42, "conjunto": "teste", "pergunta": "A integração começou a dar 401 uma hora depois de funcionar, por quê?", "fontes": ["suporte/api-erro-de-autenticacao"], "fatos": ["60 minutos"]}
+{"id": 43, "conjunto": "dev", "pergunta": "Vocês integram nativamente com o WhatsApp?", "fontes": [], "fatos": []}
+{"id": 44, "conjunto": "teste", "pergunta": "Cliente quer passar do Enterprise pro Pro, o que ele precisa fazer antes?", "fontes": ["politicas/mudanca-de-plano"], "fatos": ["25 usuarios"]}
+{"id": 45, "conjunto": "teste", "pergunta": "Qual o motivo que mais faz a gente perder oportunidade?", "fontes": ["vendas/processo-de-vendas"], "fatos": ["sem resposta"]}
+{"id": 46, "conjunto": "dev", "pergunta": "Depois que cancela, por quanto tempo dá pra baixar os dados?", "fontes": ["politicas/cancelamento"], "fatos": ["60 dias"]}
+{"id": 47, "conjunto": "teste", "pergunta": "Onde o cliente baixa a segunda via da nota?", "fontes": ["precos/faturamento-e-cobranca", "suporte/segunda-via-nota-fiscal"], "fatos": ["notas fiscais"]}
+{"id": 48, "conjunto": "teste", "pergunta": "Qual o e-mail do encarregado de dados?", "fontes": ["politicas/privacidade-lgpd"], "fatos": ["privacidade@novatech.example"]}
+{"id": 49, "conjunto": "dev", "pergunta": "Onde ficam guardados os dados dos clientes?", "fontes": ["politicas/privacidade-lgpd"], "fatos": ["brasil", "sao paulo"]}
+{"id": 50, "conjunto": "teste", "pergunta": "Qual a política de home office dos funcionários?", "fontes": [], "fatos": []}
+{"id": 51, "conjunto": "teste", "pergunta": "Qual a disponibilidade garantida do Enterprise?", "fontes": ["politicas/sla-de-suporte", "produtos/novacrm-enterprise"], "fatos": ["99,9%"]}
+{"id": 52, "conjunto": "dev", "pergunta": "O Starter tem integração por API?", "fontes": ["produtos/novacrm-starter", "produtos/api-e-integracoes"], "fatos": ["sem acesso a api", "nao tem api"]}
+{"id": 53, "conjunto": "teste", "pergunta": "A NovaTech tem escritório em Portugal?", "fontes": [], "fatos": []}
+{"id": 54, "conjunto": "teste", "pergunta": "Quem pode pedir o cancelamento da conta?", "fontes": ["politicas/cancelamento"], "fatos": ["administrador"]}
+{"id": 55, "conjunto": "dev", "pergunta": "Quanto custa o plano Ultimate?", "fontes": [], "fatos": []}
+{"id": 56, "conjunto": "teste", "pergunta": "Quanto custa cada usuário a mais no Enterprise?", "fontes": ["precos/tabela-de-precos", "produtos/novacrm-enterprise"], "fatos": ["r$ 35"]}
+{"id": 57, "conjunto": "teste", "pergunta": "Contratei um usuário no dia 12, vou pagar o mês inteiro dele?", "fontes": ["precos/faturamento-e-cobranca"], "fatos": ["proporcional"]}
+{"id": 58, "conjunto": "dev", "pergunta": "Em quantos dias cai o estorno de uma cobrança indevida?", "fontes": ["politicas/reembolso", "precos/faturamento-e-cobranca"], "fatos": ["10 dias uteis"]}
+{"id": 59, "conjunto": "teste", "pergunta": "Cliente novo desistiu na primeira semana, devolvemos o dinheiro?", "fontes": ["politicas/reembolso"], "fatos": ["14 dias", "reembolso integral"]}
+{"id": 60, "conjunto": "teste", "pergunta": "Qual a taxa de ganho do time comercial?", "fontes": ["vendas/processo-de-vendas"], "fatos": ["38,8%"]}
+{"id": 61, "conjunto": "dev", "pergunta": "Dá pra estender o trial de um cliente?", "fontes": ["politicas/periodo-de-teste"], "fatos": ["7 dias"]}
+{"id": 62, "conjunto": "teste", "pergunta": "Os contatos pararam de ir pro outro sistema, o que eu verifico?", "fontes": ["suporte/contatos-nao-chegam"], "fatos": ["pausado", "webhook"]}
