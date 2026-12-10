@@ -10,7 +10,7 @@
 
 ## 2. DuckDB como índice vetorial
 
-**Contexto.** São cerca de 150 pedaços. Um banco vetorial dedicado (Chroma, pgvector, OpenSearch) teria custo de operação sem ganho de velocidade nesse tamanho.
+**Contexto.** São 110 pedaços e 273 frases. Um banco vetorial dedicado (Chroma, pgvector, OpenSearch) teria custo de operação sem ganho de velocidade nesse tamanho.
 
 **Decisão.** Os vetores ficam numa coluna `FLOAT[384]` do DuckDB, e a busca é feita em SQL com `array_cosine_similarity`, varrendo tudo.
 

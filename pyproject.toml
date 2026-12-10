@@ -1,0 +1,9 @@
+[tool.ruff]
+line-length = 140
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "RUF"]
+ignore = ["RUF001"]  # o separador › das citações é proposital
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

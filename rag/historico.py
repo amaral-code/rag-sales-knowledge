@@ -21,7 +21,8 @@ def gerar() -> None:
               "## Período e volume\n\n",
               f"De {ini:%d/%m/%Y} a {fim:%d/%m/%Y} foram abertos {_br(len(t), 0)} tickets; "
               f"{_br((t.status == 'resolvido').sum(), 0)} estão resolvidos e {(t.status != 'resolvido').sum()} seguem abertos.\n\n",
-              "## Tickets por categoria\n\n| Categoria | Tickets | Tempo mediano até resolver | Nota média de satisfação (1 a 5) |\n| --- | ---: | ---: | ---: |\n"]
+              "## Tickets por categoria\n\n",
+              "| Categoria | Tickets | Tempo mediano até resolver | Nota média de satisfação (1 a 5) |\n| --- | ---: | ---: | ---: |\n"]
     for c, g in t.groupby("category"):
         linhas.append(f"| {NOME[c]} | {len(g)} | {_br(g.horas.median())} horas | {_br(g.csat.mean(), 2)} |\n")
     linhas.append("\n## Problemas mais frequentes\n\n| Problema relatado | Categoria | Tickets |\n| --- | --- | ---: |\n")
@@ -30,7 +31,8 @@ def gerar() -> None:
     (RAIZ / "base" / "historico" / "tickets-por-categoria.md").write_text("".join(linhas), encoding="utf-8")
 
     pr = [cab.format(t="Histórico de tickets por prioridade", d=fim.date()),
-          "## Tickets e tempo de resolução por prioridade\n\n| Prioridade | Tickets | Tempo mediano até resolver |\n| --- | ---: | ---: |\n"]
+          "## Tickets e tempo de resolução por prioridade\n\n",
+          "| Prioridade | Tickets | Tempo mediano até resolver |\n| --- | ---: | ---: |\n"]
     for p in ["urgente", "alta", "média", "baixa"]:
         g = t[t.priority == p]
         pr.append(f"| {p} | {len(g)} | {_br(g.horas.median())} horas |\n")
