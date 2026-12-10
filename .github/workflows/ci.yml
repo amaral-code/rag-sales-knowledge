@@ -1,0 +1,31 @@
+name: ci
+on:
+  push:
+  pull_request:
+permissions:
+  contents: read
+env:
+  HF_HUB_DISABLE_SYMLINKS_WARNING: "1"
+jobs:
+  testes:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: pip }
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/fastembed
+          key: fastembed-paraphrase-multilingual-MiniLM-L12-v2
+      - run: pip install -r requirements.txt
+      - run: ruff check .
+      - run: pytest -q -p no:warnings
+      - name: avaliação completa e barreira de qualidade
+        run: |
+          python -m rag.avaliar > /dev/null
+          python -c "
+          import json
+          r = json.load(open('resultados/avaliacao.json', encoding='utf-8'))['hibrido']['teste']
+          print({k: r[k] for k in ['fonte_1', 'fonte_3', 'correta', 'abstencao_correta']})
+          assert r['fonte_3']['taxa'] >= 0.90, 'a busca piorou'
+          assert r['correta']['taxa'] >= 0.65, 'as respostas pioraram'"
