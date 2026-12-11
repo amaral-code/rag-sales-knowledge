@@ -1,0 +1,44 @@
+name: release
+
+# CD: cada tag vX.Y.Z testa de novo, refaz a avaliação com a mesma barreira do CI e publica a base, o índice e os resultados.
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+env:
+  HF_HUB_DISABLE_SYMLINKS_WARNING: "1"
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11", cache: pip }
+      - uses: actions/cache@v4
+        with:
+          path: ~/.cache/fastembed
+          key: fastembed-paraphrase-multilingual-MiniLM-L12-v2
+      - run: pip install -r requirements.txt
+      - run: ruff check . && pytest -q -p no:warnings
+      - name: avaliação e barreira de qualidade
+        run: |
+          python -m rag.avaliar > /dev/null
+          python -c "
+          import json
+          r = json.load(open('resultados/avaliacao.json', encoding='utf-8'))['hibrido']['teste']
+          assert r['fonte_3']['taxa'] >= 0.90 and r['correta']['taxa'] >= 0.65, r"
+      - run: zip -qr base.zip base && zip -qr avaliacao.zip avaliacao resultados
+      - name: Publicar a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          arquivos="base.zip avaliacao.zip docs/protocolo.md docs/decisoes.md docs/runbook.md"
+          if gh release view "$GITHUB_REF_NAME" > /dev/null 2>&1; then
+            gh release upload "$GITHUB_REF_NAME" $arquivos --clobber
+          else
+            gh release create "$GITHUB_REF_NAME" $arquivos --title "$GITHUB_REF_NAME" --generate-notes --verify-tag
+          fi
